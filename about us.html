@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Golden Dragon Martial Arts</title>
+    <meta name="description" content="Learn about the philosophy, history, and values of Golden Dragon Martial Arts — more than a dojo, a legacy of strength, honor, and tradition.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ====== HEADER ====== -->
+    <header id="main-header">
+        <div class="logo">
+            <img src="photos/logo.png" alt="Golden Dragon Logo">
+            <span>Golden Dragon</span>
+        </div>
+        <nav id="main-nav">
+            <a href="index.html">Home</a>
+            <a href="about us.html" class="active">About Us</a>
+            <a href="instructor.html">Instructors</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact us.html" class="btn-nav">Contact Us</a>
+        </nav>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- ====== PAGE HERO ====== -->
+    <section class="page-hero">
+        <h1>The Way of the <span class="text-gold">Dragon</span></h1>
+        <p>More than a dojo. A legacy of strength, honor, and tradition.</p>
+    </section>
+
+    <!-- ====== ORIGIN STORY ====== -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-grid reveal">
+                <div class="about-text">
+                    <span class="section-label">Our Story</span>
+                    <h2>The Origin of <span style="color: var(--gold);">Golden Dragon</span></h2>
+                    <p>
+                        Founded in 2005 by Grandmaster Rahul Pawar, Golden Dragon Martial Arts began with a simple mission: 
+                        to create a space where students could forge not just their bodies, but their character.
+                    </p>
+                    <p>
+                        What started as a small garage dojo has grown into a premier academy. We believe that 
+                        martial arts is not about fighting; it is about <strong>mastering oneself</strong>. 
+                        Combining ancient techniques with modern sports science, we prepare our students for life's battles, 
+                        both inside and outside the ring.
+                    </p>
+                    <div class="quote-box">
+                        "The dragon rises not because it is strong, but because it is disciplined."
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="photos/about-dojo.jpg" alt="Dojo History">
+                    <div class="img-border"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== VALUES ====== -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Our Code of <span class="gold">Honor</span></h2>
+                <div class="section-divider"></div>
+                <p>The three pillars that guide every warrior at Golden Dragon.</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card reveal reveal-delay-1">
+                    <i class="fas fa-fist-raised icon-gold"></i>
+                    <h3>Strength</h3>
+                    <p>Physical power is the foundation. We build bodies that are capable, resilient, and explosive.</p>
+                </div>
+                <div class="value-card reveal reveal-delay-2">
+                    <i class="fas fa-brain icon-gold"></i>
+                    <h3>Discipline</h3>
+                    <p>Control over the mind is true mastery. We teach focus, patience, and the power of consistency.</p>
+                </div>
+                <div class="value-card reveal reveal-delay-3">
+                    <i class="fas fa-users icon-gold"></i>
+                    <h3>Community</h3>
+                    <p>We fight alone, but we train together. The dojo is a family where iron sharpens iron.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== STATS ====== -->
+    <section class="stats-bar reveal">
+        <div class="stat-item">
+            <span class="stat-number">20+</span>
+            <span class="stat-label">Years of Legacy</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">5000+</span>
+            <span class="stat-label">Students Trained</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">50+</span>
+            <span class="stat-label">Black Belts</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Dedication</span>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="photos/logo.png" alt="Golden Dragon Logo">
+                    <span>Golden Dragon</span>
+                </div>
+                <p>Professional martial arts training rooted in tradition. Building warriors since 2005.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="about us.html">About Us</a>
+                <a href="instructor.html">Instructors</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact us.html">Contact Us</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Get in Touch</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Dalvinagar, Chinchwad, Pune</p>
+                <p><i class="fas fa-envelope"></i> info@gdmartialarts.com</p>
+                <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 <span class="gold">Golden Dragon Martial Arts</span> | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- ====== SCRIPTS ====== -->
+    <script>
+        // Header scroll effect
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            header.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const mainNav = document.getElementById('main-nav');
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            mainNav.classList.toggle('open');
+        });
+        document.querySelectorAll('#main-nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                mainNav.classList.remove('open');
+            });
+        });
+
+        // Scroll reveal
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealOnScroll = () => {
+            revealElements.forEach(el => {
+                const top = el.getBoundingClientRect().top;
+                if (top < window.innerHeight - 80) el.classList.add('revealed');
+            });
+        };
+        window.addEventListener('scroll', revealOnScroll);
+        revealOnScroll();
+    </script>
+
+</body>
+</html>
